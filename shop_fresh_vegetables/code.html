@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#322f35",
+                        "on-surface": "#1d1b20",
+                        "on-tertiary-fixed": "#241a00",
+                        "surface-variant": "#e6e0e9",
+                        "on-background": "#1d1b20",
+                        "secondary-fixed": "#e9ddff",
+                        "surface": "#fdf7ff",
+                        "tertiary-fixed": "#ffdf93",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-primary": "#cfbcff",
+                        "surface-dim": "#ded8e0",
+                        "background": "#fdf7ff",
+                        "secondary-container": "#e1d4fd",
+                        "on-tertiary-fixed-variant": "#594400",
+                        "primary-fixed-dim": "#cfbcff",
+                        "outline-variant": "#cbc4d2",
+                        "secondary-fixed-dim": "#cdc0e9",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e6e0e9",
+                        "secondary": "#63597c",
+                        "surface-container": "#f2ecf4",
+                        "on-primary-fixed-variant": "#4f378a",
+                        "surface-container-high": "#ece6ee",
+                        "primary-fixed": "#e9ddff",
+                        "on-tertiary-container": "#503d00",
+                        "surface-bright": "#fdf7ff",
+                        "error": "#ba1a1a",
+                        "inverse-on-surface": "#f5eff7",
+                        "tertiary-fixed-dim": "#e7c365",
+                        "on-primary-container": "#e0d2ff",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#645a7d",
+                        "primary-container": "#6750a4",
+                        "tertiary-container": "#c9a74d",
+                        "outline": "#7a7582",
+                        "primary": "#4f378a",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#4b4263",
+                        "on-surface-variant": "#494551",
+                        "on-primary-fixed": "#22005d",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#6750a4",
+                        "on-secondary-fixed": "#1f1635",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#765b00",
+                        "surface-container-low": "#f8f2fa"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "xl": "48px",
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "margin": "clamp(16px, 5vw, 64px)",
+                        "lg": "24px"
+                    },
+                    "fontFamily": {
+                        "h2": ["Newsreader"],
+                        "h1": ["Newsreader"],
+                        "h3": ["Newsreader"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "label-sm": ["Be Vietnam Pro"],
+                        "body-md": ["Be Vietnam Pro"]
+                    },
+                    "fontSize": {
+                        "h2": ["32px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                        "h1": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "h3": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["14px", {"lineHeight": "1", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(253, 247, 255, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(203, 196, 210, 0.3);
+            box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.05);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-surface">
+<!-- TopNavBar Shell -->
+<header class="sticky top-0 w-full z-50 flex justify-between items-center px-margin py-md bg-surface/70 backdrop-blur-xl border-b border-outline-variant/30 shadow-sm">
+<div class="flex items-center gap-md">
+<span class="font-h3 text-h3 font-bold text-primary">Greenhouse Insights</span>
+</div>
+<nav class="hidden md:flex items-center gap-lg">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="/home_greenhouse_insights/code.html">Home</a>
+<a class="font-body-md text-body-md text-primary border-b-2 border-tertiary font-bold pb-1" href="/shop_fresh_vegetables/code.html">Market</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="/price_prediction_dashboard/code.html">Predictions</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="/market_insights_analytics/code.html">Insights</a>
+</nav>
+<div class="flex items-center gap-md">
+<!-- Search Bar with Live Suggestion UI -->
+<div class="relative hidden sm:block">
+<div class="flex items-center bg-surface-container-low px-md py-xs rounded-full border border-outline-variant/30 focus-within:border-tertiary transition-all">
+<span class="material-symbols-outlined text-on-surface-variant mr-xs">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-md w-48 lg:w-64" placeholder="Search vegetables..." type="text"/>
+</div>
+</div>
+<button class="p-sm rounded-full hover:bg-surface-container-high/50 transition-all">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="notifications">notifications</span>
+</button>
+<button class="p-sm rounded-full bg-secondary-container text-on-secondary-container transition-all">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+<img alt="User Profile" class="w-8 h-8 rounded-full object-cover border border-outline-variant" data-alt="A professional headshot of a person with a friendly expression, set against a clean, softly blurred office background. The lighting is bright and high-key, reflecting a modern corporate aesthetic. The color palette is neutral with soft tones, maintaining the light-mode cleanliness of the Greenhouse Insights UI." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNiN2ZyjjrOsYsZDptbNoSznCuOTIH00wL-Vlfg98x13LlIWLTKhfBeb0GO5kqEn1vn7Dk8tl19bd9_395xA93hbNPgj2mezbwVQPNTF-atekDARkjiW81iYqhiuciKh1KKK0txW1_kwyYw90cV9adER7Erc3XBiH0JpZtACtqDukTTdWsTSNR9LRDgW8NTWMHWdoF10NGpOzgg5fJyTLJIR4zEPckj8RMkJV1ZfCXWMM_ymhzenA8vTA6HxliqVgdTAkHXiKVpG4"/>
+</div>
+</header>
+<div class="flex h-[calc(100vh-80px)] overflow-hidden">
+<!-- Filters Sidebar -->
+<aside class="hidden lg:flex flex-col w-72 bg-surface-container-low/80 backdrop-blur-2xl border-r border-outline-variant/20 p-lg overflow-y-auto">
+<div class="flex items-center gap-sm mb-xl">
+<span class="material-symbols-outlined text-primary" data-icon="filter_alt">filter_alt</span>
+<span class="font-h3 text-h3 text-primary">Filters</span>
+</div>
+<!-- Price Range -->
+<div class="mb-lg">
+<h4 class="font-label-sm text-label-sm text-on-surface-variant mb-md uppercase tracking-wider">Price Range</h4>
+<div class="space-y-sm">
+<input class="w-full accent-primary" max="50" min="0" type="range"/>
+<div class="flex justify-between text-label-sm text-on-surface-variant">
+<span>$0</span>
+<span>$50/kg</span>
+</div>
+</div>
+</div>
+<!-- Categories -->
+<div class="mb-lg">
+<h4 class="font-label-sm text-label-sm text-on-surface-variant mb-md uppercase tracking-wider">Category</h4>
+<div class="space-y-xs">
+<label class="flex items-center gap-sm p-sm rounded-xl hover:bg-surface-variant/50 cursor-pointer transition-all">
+<input checked="" class="rounded text-primary focus:ring-primary border-outline" type="checkbox"/>
+<span class="text-body-md">Leafy Greens</span>
+</label>
+<label class="flex items-center gap-sm p-sm rounded-xl hover:bg-surface-variant/50 cursor-pointer transition-all">
+<input class="rounded text-primary focus:ring-primary border-outline" type="checkbox"/>
+<span class="text-body-md">Root Vegetables</span>
+</label>
+<label class="flex items-center gap-sm p-sm rounded-xl hover:bg-surface-variant/50 cursor-pointer transition-all">
+<input class="rounded text-primary focus:ring-primary border-outline" type="checkbox"/>
+<span class="text-body-md">Cruciferous</span>
+</label>
+<label class="flex items-center gap-sm p-sm rounded-xl hover:bg-surface-variant/50 cursor-pointer transition-all">
+<input class="rounded text-primary focus:ring-primary border-outline" type="checkbox"/>
+<span class="text-body-md">Allium</span>
+</label>
+</div>
+</div>
+<!-- Organic Status -->
+<div class="mb-lg">
+<h4 class="font-label-sm text-label-sm text-on-surface-variant mb-md uppercase tracking-wider">Product Type</h4>
+<div class="flex flex-wrap gap-sm">
+<button class="px-md py-xs rounded-full glass-card border-tertiary text-primary text-label-sm">Organic</button>
+<button class="px-md py-xs rounded-full glass-card border-outline-variant text-on-surface-variant text-label-sm">Conventional</button>
+<button class="px-md py-xs rounded-full glass-card border-outline-variant text-on-surface-variant text-label-sm">Hydroponic</button>
+</div>
+</div>
+<div class="mt-auto pt-lg">
+<button class="w-full bg-primary text-on-primary py-md rounded-xl font-body-md font-medium hover:opacity-90 transition-opacity">Apply Filters</button>
+</div>
+</aside>
+<!-- Main Product Grid -->
+<main class="flex-1 overflow-y-auto p-margin">
+<div class="flex justify-between items-end mb-xl">
+<div>
+<h1 class="font-h1 text-h1 text-on-surface">Fresh Harvest</h1>
+<p class="text-body-lg text-on-surface-variant">Predicted freshness for the next 48 hours.</p>
+</div>
+<div class="flex gap-sm">
+<button class="p-sm rounded-lg glass-card text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined">grid_view</span>
+</button>
+<button class="p-sm rounded-lg text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined">view_list</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4 gap-gutter">
+<!-- Product Card 1 -->
+<div class="glass-card rounded-2xl overflow-hidden hover:scale-[1.02] transition-all group">
+<div class="relative h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A macro shot of vibrant, dew-kissed organic kale leaves in a bright, sunlit greenhouse. The lighting is soft and natural, emphasizing the rich textures and deep forest greens of the foliage. The scene evokes a sense of extreme freshness and sustainable farming practices, aligned with the Digital Greenhouse aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2vL0ivpKj-xiXW77v1UHzFdsEb2n36SbcDaGNX335yc5m_WOWXjBuWY_IKQBRWRrDhGN9JkcrmGd956_D8nl5ajmyg6URIsbxlInAxNMTUj0r3a3deYAwBBgCrBRdnEEv8nWnlYaWS20QpFfUH4OQ2AU-JlkzzK_WGzivKwD72mmA1VCmxNp6nrfg06bJAFGhieaVP1GISUHQN4inrebVwQCxp2wVMsZjPVZ9jOaDtIDabt_rK3rrq9BhS_xaPewGxmN7M5nZeyg"/>
+<span class="absolute top-md right-md px-sm py-xs bg-tertiary-container text-on-tertiary-container text-label-sm rounded-full backdrop-blur-md">Organic</span>
+</div>
+<div class="p-md">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-h3 text-h3 text-on-surface">Heirloom Kale</h3>
+<span class="text-primary font-bold">$4.50/kg</span>
+</div>
+<p class="text-label-sm text-on-surface-variant mb-md">In Stock: 45kg</p>
+<div class="flex gap-sm">
+<button class="flex-1 bg-primary text-on-primary py-sm rounded-xl font-medium hover:opacity-90 active:scale-95 transition-all flex items-center justify-center gap-xs">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+                                Add to Cart
+                            </button>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="glass-card rounded-2xl overflow-hidden hover:scale-[1.02] transition-all group">
+<div class="relative h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A cluster of crisp, bright red cherry tomatoes still on the vine, glistening with water droplets. The setting is a minimalist white marble tabletop with soft, diffused side-lighting that creates gentle shadows. The overall mood is clean, fresh, and gourmet, fitting perfectly into the minimalist layout philosophy of the Greenhouse app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOqUN8FJ1osfDxq_jO55SRGj2_GYWZhmMPQutStgOmKj7OEra6eh6gxrSh9I8LBP7TjK61xe3qgXCepYWiumDUN1ceV6gdyY3lS99qIm9P-IlAoeubRthxu2hr3sayX9tcKe7IfhCwQyJIZ4D0_jiGtfZe--dIg4i-oFqNAZaqKICzO2RL6kJ22xCRc3EANpFS-kwe7YS8lsVIyLYKu4VHbu5rH5EoPYYRD4TYxJLpLBMKJ1qvUS1CSgVkNuAgJVDKXq4IDY9LCT0"/>
+</div>
+<div class="p-md">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-h3 text-h3 text-on-surface">Vine Tomatoes</h3>
+<span class="text-primary font-bold">$6.20/kg</span>
+</div>
+<p class="text-label-sm text-on-surface-variant mb-md">In Stock: 12kg</p>
+<button class="w-full bg-primary text-on-primary py-sm rounded-xl font-medium hover:opacity-90 active:scale-95 transition-all flex items-center justify-center gap-xs">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+                            Add to Cart
+                        </button>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="glass-card rounded-2xl overflow-hidden hover:scale-[1.02] transition-all group">
+<div class="relative h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Earthy purple and orange carrots with their lush green tops still attached, laid out on a rustic but clean sand-colored textile. The lighting is warm and organic, suggestive of a high-end farmers market at dawn. The image emphasizes the tactile, organic warmth of the produce against a minimalist, breathable background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKEJeEUTBDXv4r72lNd3qnrquFnaSRrqwfe9fT-VmdxTStP-7283Y5oGvvRXqRf3atKKtarp5lXVaE8ta8PWuTbfzmhxD81Ni5WfHlZKg54hPUQj8-afhS2pnsl1OWTlYsrpF2raVzUR-433g-cry_NSbzXlC65KC6hA1Lk6_1DL3ifODv2-1A2KLzX0uBcwbTXNp-X3BBGZzbTjnBVYrHU-SX2g7KrItEOP2CMbmmjogDph2bq2MB64s6szhJgIjbBe_kdr-HkHk"/>
+<span class="absolute top-md right-md px-sm py-xs bg-error-container text-on-error-container text-label-sm rounded-full backdrop-blur-md">Low Stock</span>
+</div>
+<div class="p-md">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-h3 text-h3 text-on-surface">Rainbow Carrots</h3>
+<span class="text-primary font-bold">$3.80/kg</span>
+</div>
+<p class="text-label-sm text-on-surface-variant mb-md">In Stock: 3kg</p>
+<button class="w-full bg-primary text-on-primary py-sm rounded-xl font-medium hover:opacity-90 active:scale-95 transition-all flex items-center justify-center gap-xs">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+                            Add to Cart
+                        </button>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="glass-card rounded-2xl overflow-hidden hover:scale-[1.02] transition-all group">
+<div class="relative h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A dramatic close-up of a vibrant purple bell pepper with a glossy, reflective surface. The pepper is set against a dark, forest-green background that provides high contrast and depth. Soft rim lighting highlights its organic curves, showcasing the transparency and freshness promised by the Greenhouse brand personality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4E-9A5qtSxRJ6SZ7Qx0t31kCHzc4eypcYVIMET2eP6SqIHgcULaWLOj_s0bFE24-KyGDf48hPE5VqMe5jIEt_8Q3mLsT7-NM10OhTluRdLgTwqJosjb35-oOsIq-Cj2l14Togm81zfESpWb4z2ZB8nmioq_ui51LcCv1vZ0qgvxGi_iHk85tUDEdpkPzb9cR4SNtZhoYl9OZoLKQWtfGrKc8u697II3N8wXHezpOoThSBCbZgf7xWvFjMFiIsX_J_4sfj2SzcTsg"/>
+</div>
+<div class="p-md">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-h3 text-h3 text-on-surface">Bell Peppers</h3>
+<span class="text-primary font-bold">$5.10/kg</span>
+</div>
+<p class="text-label-sm text-on-surface-variant mb-md">In Stock: 28kg</p>
+<button class="w-full bg-primary text-on-primary py-sm rounded-xl font-medium hover:opacity-90 active:scale-95 transition-all flex items-center justify-center gap-xs">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+                            Add to Cart
+                        </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Shopping Cart Sidebar -->
+<aside class="hidden xl:flex flex-col w-80 bg-surface-container-highest/20 border-l border-outline-variant/20 p-lg overflow-y-auto">
+<div class="flex items-center justify-between mb-xl">
+<span class="font-h3 text-h3 text-primary">Your Basket</span>
+<span class="px-sm py-xs bg-secondary-container text-on-secondary-container text-label-sm rounded-full">3 Items</span>
+</div>
+<div class="space-y-md mb-xl">
+<!-- Cart Item 1 -->
+<div class="flex gap-md group">
+<img class="w-16 h-16 rounded-xl object-cover" data-alt="Thumbnail size image of fresh organic kale leaves with a vibrant green color and crisp texture. The lighting is bright and clean, maintaining the high-end digital greenhouse aesthetic in a compact visual format." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHDaTOI5I5NRm5pihxicqTOsBwEei8RclaRzoFCdg-zPvQurRzrNCzYL5cdpdYuhMOZo-98JjzbRnNknDmHj2nFv5mRo1s_gIWchr9iOV0L-0l_5DD5rafj34k2ISjBx_0C1SjtelljQhjb6y0eXgG-3KoQyaJ8VZMgtuvcW9LDemm7yesEmU1MfofFMjZ5PE-AbBt8mTl3o1UkbImN_l6Dja-IobxcK_wQIyuWIYHElUlW9Rhh_LPNqi28SmFsgC401V0FX3M950"/>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<p class="font-medium text-body-md">Heirloom Kale</p>
+<button class="text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<div class="flex justify-between items-center mt-xs">
+<div class="flex items-center gap-sm">
+<button class="w-6 h-6 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant">-</button>
+<span class="text-label-sm">2kg</span>
+<button class="w-6 h-6 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant">+</button>
+</div>
+<span class="font-bold text-primary">$9.00</span>
+</div>
+</div>
+</div>
+<!-- Cart Item 2 -->
+<div class="flex gap-md group">
+<img class="w-16 h-16 rounded-xl object-cover" data-alt="Thumbnail of bright red cherry tomatoes on a vine, looking fresh and juicy. The lighting is clean and professional, emphasizing high quality and freshness for the shopping cart view." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4sRPEWaNEpQdSJlGPKYtBE9Q1jHQcZn1jEOpd6ZzQOtMnANt4WKzqlFJmXt74c_1JKkzBBPtApqyJCcgrnNPLlx8CEdfJu0_V5HAMg_MqTiIBrQK7kDYCOgvjs-twn4pn141epGxAV3LPgxaIL0oIZvzNKFgvKCf3dEhU-N7f6a9INtea2WuOATXXD3HS7hmoX6mxCzx5HA-qKP7JAWdN7saPFNix0E1sjC-Hfsiry0G4r2HvMDgaPeSUFrBxQV9f1aF5fB1zatk"/>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<p class="font-medium text-body-md">Vine Tomatoes</p>
+<button class="text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<div class="flex justify-between items-center mt-xs">
+<div class="flex items-center gap-sm">
+<button class="w-6 h-6 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant">-</button>
+<span class="text-label-sm">1kg</span>
+<button class="w-6 h-6 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant">+</button>
+</div>
+<span class="font-bold text-primary">$6.20</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Summary -->
+<div class="mt-auto glass-card p-md rounded-2xl border-none">
+<div class="space-y-sm mb-md">
+<div class="flex justify-between text-on-surface-variant">
+<span>Subtotal</span>
+<span>$15.20</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>Delivery</span>
+<span class="text-tertiary">FREE</span>
+</div>
+<div class="border-t border-outline-variant/30 pt-sm flex justify-between font-bold text-body-lg text-on-surface">
+<span>Total</span>
+<span>$15.20</span>
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary py-md rounded-xl font-bold flex items-center justify-center gap-sm hover:opacity-90 transition-opacity">
+                    Checkout Now
+                    <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</aside>
+</div>
+<!-- Footer Shell -->
+<footer class="w-full px-margin py-xl flex flex-col md:flex-row justify-between items-center gap-md bg-surface-container-highest border-t border-outline-variant/10">
+<div class="flex flex-col items-center md:items-start gap-xs">
+<span class="font-h3 text-h3 text-primary">Greenhouse Insights</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 Digital Greenhouse. Fresh data for fresh produce.</p>
+</div>
+<div class="flex gap-lg">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-opacity" href="#">Sustainability Report</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-opacity" href="#">Farmer Portal</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-opacity" href="#">API Docs</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-opacity" href="#">Privacy</a>
+</div>
+</footer>
+<script src="/main.js"></script>
+</body></html>

@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;500;600;700&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#322f35",
+                    "on-surface": "#1d1b20",
+                    "on-tertiary-fixed": "#241a00",
+                    "surface-variant": "#e6e0e9",
+                    "on-background": "#1d1b20",
+                    "secondary-fixed": "#e9ddff",
+                    "surface": "#fdf7ff",
+                    "tertiary-fixed": "#ffdf93",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-primary": "#cfbcff",
+                    "surface-dim": "#ded8e0",
+                    "background": "#fdf7ff",
+                    "secondary-container": "#e1d4fd",
+                    "on-tertiary-fixed-variant": "#594400",
+                    "primary-fixed-dim": "#cfbcff",
+                    "outline-variant": "#cbc4d2",
+                    "secondary-fixed-dim": "#cdc0e9",
+                    "on-error": "#ffffff",
+                    "surface-container-highest": "#e6e0e9",
+                    "secondary": "#63597c",
+                    "surface-container": "#f2ecf4",
+                    "on-primary-fixed-variant": "#4f378a",
+                    "surface-container-high": "#ece6ee",
+                    "primary-fixed": "#e9ddff",
+                    "on-tertiary-container": "#503d00",
+                    "surface-bright": "#fdf7ff",
+                    "error": "#ba1a1a",
+                    "inverse-on-surface": "#f5eff7",
+                    "tertiary-fixed-dim": "#e7c365",
+                    "on-primary-container": "#e0d2ff",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-container": "#645a7d",
+                    "primary-container": "#6750a4",
+                    "tertiary-container": "#c9a74d",
+                    "outline": "#7a7582",
+                    "primary": "#4f378a",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed-variant": "#4b4263",
+                    "on-surface-variant": "#494551",
+                    "on-primary-fixed": "#22005d",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-tint": "#6750a4",
+                    "on-secondary-fixed": "#1f1635",
+                    "on-primary": "#ffffff",
+                    "tertiary": "#765b00",
+                    "surface-container-low": "#f8f2fa"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xs": "4px",
+                    "sm": "8px",
+                    "md": "16px",
+                    "xl": "48px",
+                    "unit": "8px",
+                    "gutter": "24px",
+                    "margin": "clamp(16px, 5vw, 64px)",
+                    "lg": "24px"
+            },
+            "fontFamily": {
+                    "h2": ["Newsreader"],
+                    "h1": ["Newsreader"],
+                    "h3": ["Newsreader"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "label-sm": ["Be Vietnam Pro"],
+                    "body-md": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "h2": ["32px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "h1": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "h3": ["24px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["14px", {"lineHeight": "1", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #fdf7ff; color: #1d1b20; font-family: 'Be Vietnam Pro', sans-serif; }
+        .glass-card {
+            background: rgba(253, 247, 255, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(203, 196, 210, 0.3);
+            box-shadow: 0px 10px 30px rgba(0,0,0,0.05);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 flex justify-between items-center px-margin py-md bg-surface/70 backdrop-blur-xl border-b border-outline-variant/30 shadow-sm">
+<div class="flex items-center gap-md">
+<span class="font-h3 text-h3 font-bold text-primary">Greenhouse Insights</span>
+</div>
+<nav class="hidden md:flex items-center gap-xl">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="/home_greenhouse_insights/code.html">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="/shop_fresh_vegetables/code.html">Market</a>
+<a class="font-body-md text-body-md text-primary border-b-2 border-tertiary font-bold pb-1" href="/price_prediction_dashboard/code.html">Predictions</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="/market_insights_analytics/code.html">Insights</a>
+</nav>
+<div class="flex items-center gap-md">
+<div class="relative hidden sm:block">
+<input class="bg-surface-container-low border-none rounded-full py-xs px-lg focus:ring-2 focus:ring-tertiary-container w-64 text-body-md" placeholder="Search markets..." type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+</div>
+<span class="material-symbols-outlined text-primary cursor-pointer p-sm hover:bg-surface-container-high/50 rounded-full transition-all">notifications</span>
+<img alt="User profile" class="w-10 h-10 rounded-full object-cover border-2 border-primary-container" data-alt="A professional close-up portrait of a user with a friendly expression, set against a soft, out-of-focus greenhouse background. The lighting is warm and natural, emphasizing a clean and high-end digital aesthetic. The overall color palette features soft purples and lush greens, consistent with a modern health and data application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYV5UzKvU4atJsuaYutEzwfBphtot48ZfH3P-nfsgAm9JkSv51QxFHZK91hjTIMC05IIXLMKFMHcJUNzBBUheQQBnhRHZ_HuMx8YSkeM6hkTs0eJ-ppDTw8mXHy0e-IFxazl4OMLq9IHo_Gdw1czUm_acuwaAwt2m44FZ5TcFFynF7y9H3uduI3EktgYxdBo9WS8qVcE3KXoey5FG8ye9AH5faVk5yyCrp4OrnFWJ7ZTenJ1rZCScWKOfwHY4dZZuTGG_BzDCjLvM"/>
+</div>
+</header>
+<div class="flex flex-1 overflow-hidden">
+<!-- SideNavBar -->
+<aside class="hidden lg:flex flex-col h-full py-lg gap-sm h-screen w-64 bg-surface-container-low/80 backdrop-blur-2xl border-r border-outline-variant/20 shadow-lg shrink-0">
+<div class="px-md mb-lg">
+<h2 class="font-h3 text-h3 text-primary">Market Intelligence</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Predictive Freshness</p>
+</div>
+<div class="flex flex-col gap-xs flex-1">
+<a class="text-on-surface-variant hover:bg-surface-variant/50 rounded-xl flex items-center gap-md p-md mx-sm transition-transform duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-body-md">Dashboard</span>
+</a>
+<a class="text-on-surface-variant hover:bg-surface-variant/50 rounded-xl flex items-center gap-md p-md mx-sm transition-transform duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">trending_up</span>
+<span class="font-body-md">Market Trends</span>
+</a>
+<a class="bg-secondary-container text-on-secondary-container rounded-xl flex items-center gap-md p-md mx-sm" href="#">
+<span class="material-symbols-outlined">notifications_active</span>
+<span class="font-body-md">Price Alerts</span>
+</a>
+<a class="text-on-surface-variant hover:bg-surface-variant/50 rounded-xl flex items-center gap-md p-md mx-sm transition-transform duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="font-body-md">Harvest Calendar</span>
+</a>
+<a class="text-on-surface-variant hover:bg-surface-variant/50 rounded-xl flex items-center gap-md p-md mx-sm transition-transform duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-body-md">Analytics</span>
+</a>
+</div>
+<div class="mt-auto px-md pt-md border-t border-outline-variant/20">
+<button class="w-full bg-primary text-on-primary font-body-md py-md rounded-xl hover:opacity-90 transition-all mb-md">Support Farmers</button>
+<a class="text-on-surface-variant hover:bg-surface-variant/50 rounded-xl flex items-center gap-md p-md mb-xs" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-body-md">Settings</span>
+</a>
+<a class="text-on-surface-variant hover:bg-surface-variant/50 rounded-xl flex items-center gap-md p-md" href="#">
+<span class="material-symbols-outlined">help_outline</span>
+<span class="font-body-md">Help</span>
+</a>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto p-margin">
+<div class="max-w-7xl mx-auto space-y-xl">
+<!-- Page Title Area -->
+<div class="flex flex-col md:flex-row justify-between items-end gap-md">
+<div>
+<h1 class="font-h1 text-h1 text-on-surface">Price Predictions</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Real-time market insights powered by Greenhouse AI.</p>
+</div>
+<div class="flex gap-sm">
+<button class="flex items-center gap-sm px-lg py-sm glass-card rounded-full border border-outline-variant hover:bg-surface-container-high transition-all">
+<span class="material-symbols-outlined">filter_list</span>
+<span class="font-label-sm">Filters</span>
+</button>
+<button class="flex items-center gap-sm px-lg py-sm bg-primary text-on-primary rounded-full hover:shadow-lg transition-all">
+<span class="material-symbols-outlined">share</span>
+<span class="font-label-sm">Export Data</span>
+</button>
+</div>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Prediction Input Card -->
+<div class="md:col-span-4 glass-card p-lg rounded-3xl flex flex-col gap-md">
+<h3 class="font-h3 text-h3 text-primary">Insight Parameters</h3>
+<form class="space-y-md">
+<div>
+<label class="font-label-sm text-on-surface-variant mb-xs block">Vegetable Type</label>
+<select class="w-full bg-surface-container-low border-none rounded-xl py-md px-md focus:ring-2 focus:ring-tertiary focus:border-transparent font-body-md">
+<option>Heirloom Tomatoes</option>
+<option>Organic Kale</option>
+<option>Romanesco Broccoli</option>
+<option>Sweet Potatoes</option>
+</select>
+</div>
+<div>
+<label class="font-label-sm text-on-surface-variant mb-xs block">Market Location</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-tertiary">location_on</span>
+<input class="w-full bg-surface-container-low border-none rounded-xl py-md pl-11 pr-md focus:ring-2 focus:ring-tertiary font-body-md" type="text" value="San Francisco Central"/>
+</div>
+</div>
+<div>
+<label class="font-label-sm text-on-surface-variant mb-xs block">Projection Season</label>
+<div class="grid grid-cols-2 gap-sm">
+<button class="bg-primary text-on-primary py-sm rounded-xl font-label-sm" type="button">Autumn 2024</button>
+<button class="bg-surface-container-high text-on-surface-variant py-sm rounded-xl font-label-sm hover:bg-surface-variant transition-colors" type="button">Winter 2024</button>
+</div>
+</div>
+<button class="w-full py-md bg-tertiary-container text-on-tertiary-container font-bold rounded-xl hover:opacity-90 transition-transform active:scale-95 mt-md">Recalculate Model</button>
+</form>
+</div>
+<!-- AI Prediction Summary Card -->
+<div class="md:col-span-8 glass-card p-lg rounded-3xl overflow-hidden relative group">
+<div class="absolute top-0 right-0 p-lg opacity-10 pointer-events-none group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-[120px]">psychology</span>
+</div>
+<div class="relative z-10 h-full flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-sm bg-tertiary/10 text-tertiary px-md py-xs rounded-full border border-tertiary/20">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-label-sm uppercase tracking-wider">AI High Confidence</span>
+</div>
+<span class="text-on-surface-variant font-label-sm">Last updated: 5m ago</span>
+</div>
+<div class="mt-xl flex flex-col md:flex-row items-center gap-xl">
+<div class="flex-1 text-center md:text-left">
+<p class="font-label-sm text-on-surface-variant">Current Price /kg</p>
+<h2 class="text-[48px] font-bold text-on-surface">$4.25</h2>
+</div>
+<div class="w-px h-16 bg-outline-variant/30 hidden md:block"></div>
+<div class="flex-1 text-center md:text-left">
+<p class="font-label-sm text-on-surface-variant">Predicted (Nov 15)</p>
+<h2 class="text-[48px] font-bold text-primary">$3.80</h2>
+</div>
+<div class="flex-1 text-center bg-error-container/30 p-md rounded-2xl border border-error/10">
+<div class="flex items-center justify-center gap-xs text-error">
+<span class="material-symbols-outlined">trending_down</span>
+<span class="font-bold text-h3">10.6%</span>
+</div>
+<p class="font-label-sm text-on-surface-variant">Price Drop Expected</p>
+</div>
+</div>
+<div class="mt-xl grid grid-cols-2 md:grid-cols-4 gap-md">
+<div class="p-md bg-surface-container-high/50 rounded-2xl">
+<p class="font-label-sm text-on-surface-variant">Volatility</p>
+<p class="font-bold text-on-surface">Low</p>
+</div>
+<div class="p-md bg-surface-container-high/50 rounded-2xl">
+<p class="font-label-sm text-on-surface-variant">Demand Forecast</p>
+<p class="font-bold text-on-surface">Stable</p>
+</div>
+<div class="p-md bg-surface-container-high/50 rounded-2xl">
+<p class="font-label-sm text-on-surface-variant">Stock Level</p>
+<p class="font-bold text-on-surface">High</p>
+</div>
+<div class="p-md bg-surface-container-high/50 rounded-2xl">
+<p class="font-label-sm text-on-surface-variant">Source Index</p>
+<p class="font-bold text-on-surface">94/100</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Chart: Price Trends -->
+<div class="md:col-span-8 glass-card p-lg rounded-3xl min-h-[400px] flex flex-col">
+<div class="flex justify-between items-center mb-lg">
+<div>
+<h3 class="font-h3 text-h3 text-on-surface">6-Month Price Trajectory</h3>
+<p class="font-label-sm text-on-surface-variant">Market average vs Greenhouse AI Prediction</p>
+</div>
+<div class="flex gap-xs">
+<button class="p-sm glass-card rounded-lg hover:bg-surface-container-high"><span class="material-symbols-outlined text-body-md">zoom_in</span></button>
+<button class="p-sm glass-card rounded-lg hover:bg-surface-container-high"><span class="material-symbols-outlined text-body-md">download</span></button>
+</div>
+</div>
+<div class="flex-1 relative mt-md flex items-end justify-between px-md gap-sm">
+<!-- Visual Chart Mockup -->
+<div class="absolute inset-x-0 bottom-0 h-[80%] flex items-end justify-between px-10">
+<div class="w-1.5 h-[60%] bg-outline-variant/20 rounded-t-full"></div>
+<div class="w-1.5 h-[55%] bg-outline-variant/20 rounded-t-full"></div>
+<div class="w-1.5 h-[70%] bg-outline-variant/20 rounded-t-full"></div>
+<div class="w-1.5 h-[85%] bg-outline-variant/20 rounded-t-full"></div>
+<div class="w-1.5 h-[65%] bg-outline-variant/20 rounded-t-full"></div>
+<div class="w-1.5 h-[50%] bg-outline-variant/20 rounded-t-full"></div>
+<div class="w-1.5 h-[45%] bg-primary rounded-t-full shadow-[0_0_20px_rgba(103,80,164,0.3)]"></div>
+<div class="w-1.5 h-[40%] bg-primary/40 rounded-t-full border-t-2 border-dashed border-primary"></div>
+<div class="w-1.5 h-[35%] bg-primary/20 rounded-t-full border-t-2 border-dashed border-primary"></div>
+<div class="w-1.5 h-[30%] bg-primary/10 rounded-t-full border-t-2 border-dashed border-primary"></div>
+</div>
+<!-- Trend Line Overlay -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none" preserveaspectratio="none">
+<path d="M0,200 Q150,150 300,180 T600,120 T900,220" fill="none" stroke="#4f378a" stroke-width="3"></path>
+<path d="M600,120 T900,180" fill="none" stroke="#4f378a" stroke-dasharray="8 4" stroke-width="2"></path>
+<circle cx="600" cy="120" fill="#4f378a" r="6"></circle>
+</svg>
+</div>
+<div class="flex justify-between mt-md px-10 text-label-sm text-on-surface-variant">
+<span>JUN</span><span>JUL</span><span>AUG</span><span>SEP</span><span>OCT</span><span>NOV</span><span>DEC</span>
+</div>
+</div>
+<!-- Gauge and Mini Widgets -->
+<div class="md:col-span-4 flex flex-col gap-gutter">
+<!-- Confidence Gauge -->
+<div class="glass-card p-lg rounded-3xl flex-1 flex flex-col items-center justify-center text-center">
+<h3 class="font-label-sm text-on-surface-variant uppercase tracking-widest mb-md">Model Confidence</h3>
+<div class="relative w-40 h-40">
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-surface-container-high" cx="80" cy="80" fill="transparent" r="70" stroke="currentColor" stroke-width="12"></circle>
+<circle class="text-tertiary" cx="80" cy="80" fill="transparent" r="70" stroke="currentColor" stroke-dasharray="440" stroke-dashoffset="52.8" stroke-width="12"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center rotate-90">
+<span class="text-h2 font-bold text-on-surface">88%</span>
+<span class="text-label-sm text-on-surface-variant">Optimal</span>
+</div>
+</div>
+<p class="mt-md font-body-md text-on-surface-variant px-md">High data consistency found in regional harvesting reports.</p>
+</div>
+<!-- Mini Widget: Seasonal Factors -->
+<div class="glass-card p-lg rounded-3xl">
+<h3 class="font-label-sm text-on-surface-variant uppercase tracking-widest mb-md">Risk Factors</h3>
+<div class="space-y-sm">
+<div class="flex items-center justify-between">
+<span class="font-body-md">Weather Impact</span>
+<span class="px-md py-xs bg-surface-container-high rounded-full font-label-sm text-on-surface">Minimal</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-md">Fuel Costs</span>
+<span class="px-md py-xs bg-error-container/20 rounded-full font-label-sm text-error">+2.4%</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-md">Fertilizer Supply</span>
+<span class="px-md py-xs bg-secondary-container rounded-full font-label-sm text-on-secondary-container">Normal</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Details Area -->
+<div class="glass-card rounded-3xl p-lg">
+<h3 class="font-h3 text-h3 mb-lg text-primary">Related Market Correlations</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<div class="flex gap-md p-md hover:bg-surface-container-high/30 rounded-2xl transition-all cursor-pointer border border-transparent hover:border-outline-variant/20">
+<img alt="Potato Market" class="w-20 h-20 rounded-xl object-cover" data-alt="A macro photograph of fresh organic potatoes still covered in light soil, lying on a rustic wooden table. The lighting is soft and golden, highlighting the natural textures and earthy tones of the vegetables. The scene conveys a sense of farm-to-table freshness and agricultural reliability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWE_If6OgFKFyqiK6dxywaUCh2KGRs99aTM4pbPPu7CSTZR5LUkRo9wCwj5RS9rvHCdDkhOAyQyHROMhQW6O7RNYeN-_lqUC4F-tFuC0C1j7wD_O99PrnEUP9EsLYjnXCB85AyY1OLpNvNNSuU4af6eyEVmo8ONS1jy-uRXHciQoZiahL0ODxZzlQ9k4xS6cV-b79drkQj5on5mLR8VNxTwD2Sft3KtLNwvB-aSzD9YycXhqAxC4yX0e_2fOHdYB3NxxVizBnkyWA"/>
+<div>
+<h4 class="font-bold text-on-surface">Root Vegetables</h4>
+<p class="font-label-sm text-on-surface-variant">High correlation (0.82)</p>
+<p class="font-body-md text-on-surface mt-xs">Stable prices expected.</p>
+</div>
+</div>
+<div class="flex gap-md p-md hover:bg-surface-container-high/30 rounded-2xl transition-all cursor-pointer border border-transparent hover:border-outline-variant/20">
+<img alt="Lettuce Market" class="w-20 h-20 rounded-xl object-cover" data-alt="A lush, close-up shot of vibrant green organic lettuce leaves with delicate water droplets shimmering on the surface. The lighting is bright and airy, typical of a high-key morning greenhouse setting. The colors are dominated by fresh lime and forest greens, creating a refreshing and healthy atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCRfM3HpKUYSVlcKL7bdzoFWeFmenEUOpZcs6tfYtfwkyEG5uMjzi8VOY20WGDFVmEYZu9kAwqWIBNiWD8q3vhilZuq-mDpldrnJcB45ZS5AqVFLuBpfw1bytw86NecyklA6o3yL3fkvsCOSbWg3fLJ8ph0Bo77OwjzY15z-2Y7PEeUPcimA_PtuVDxD25sAD1jPxsT5Ne8wY7JlzRoH8A64iDnzV4cNipbGPwNzNLW2WeNTaf8u38LUlGKeGYZJI14KoySWGb1QU"/>
+<div>
+<h4 class="font-bold text-on-surface">Leafy Greens</h4>
+<p class="font-label-sm text-on-surface-variant">Low correlation (0.15)</p>
+<p class="font-body-md text-on-surface mt-xs">Extreme volatility noted.</p>
+</div>
+</div>
+<div class="flex gap-md p-md hover:bg-surface-container-high/30 rounded-2xl transition-all cursor-pointer border border-transparent hover:border-outline-variant/20">
+<img alt="Bell Pepper Market" class="w-20 h-20 rounded-xl object-cover" data-alt="A vibrant arrangement of shiny red, yellow, and green bell peppers in a minimalist ceramic bowl. The scene is illuminated with professional studio lighting, creating sharp highlights and soft shadows on the smooth surfaces of the peppers. The aesthetic is clean, modern, and highlights the premium quality of the produce." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCp8gZMJGbR9QjfAlO9ZvDeMArQweEwSUoggVdprAR6JSxLo1CTrgDPEnAD1bdn33r4Vnck0rpFSWxw5-9g0rEyCKTI6MQyCouskVisx9BdnW7m8iAvNqaMzXL1d-JK5q65gV1N41JrH71o26pdTFkklTJonAWDWA-noKxgj_7pFiJIg9J07Xdhp7pPnUj4yCTPEo5vnUFgpoCshsxyK1pnzC0bS0niZm7xe5vjsbHbrqN-zQd7QKy_hR-1OnGez1JBQdMigtxfCNs"/>
+<div>
+<h4 class="font-bold text-on-surface">Peppers &amp; Chilis</h4>
+<p class="font-label-sm text-on-surface-variant">Moderate correlation (0.45)</p>
+<p class="font-body-md text-on-surface mt-xs">Seasonal peak approaching.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- Footer -->
+<footer class="w-full px-margin py-xl flex flex-col md:flex-row justify-between items-center gap-md bg-surface-container-highest">
+<div class="flex flex-col gap-xs">
+<span class="font-h3 text-h3 text-primary">Greenhouse Insights</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 Digital Greenhouse. Fresh data for fresh produce.</p>
+</div>
+<div class="flex gap-xl">
+<a class="font-label-sm text-on-surface-variant hover:text-primary transition-opacity" href="#">Sustainability Report</a>
+<a class="font-label-sm text-on-surface-variant hover:text-primary transition-opacity" href="#">Farmer Portal</a>
+<a class="font-label-sm text-on-surface-variant hover:text-primary transition-opacity" href="#">API Docs</a>
+<a class="font-label-sm text-on-surface-variant hover:text-primary transition-opacity" href="#">Privacy</a>
+</div>
+</footer>
+<script src="/main.js"></script>
+</body></html>
